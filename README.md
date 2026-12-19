@@ -1,183 +1,35 @@
-## Jay Guwalani
+### Jay Guwalani
 
-<div align="center">
+AI/ML & distributed systems engineer. Building LLM inference infra, agent protocols, and HPC-scale training pipelines.
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=AI+Engineer+%2F+Architect;Software+Engineer;Full+Stack+Data+Scientist;Enterprise+ML+%26+Generative+AI;24B%2B+Records+%7C+Sub-200ms+Latency&font=Fira%20Code&center=true&width=500&height=45&duration=4000&pause=1000&color=58A6FF)
-
-</div>
-
-I build enterprise-scale distributed systems, real-time inference pipelines, and production software. My work spans **24B+ records/day** at **sub-200ms latency**, with **$122.9M+ in quantifiable cost savings** through ML-driven optimization.
-
-
-<div align="center">
-
-[![AWS](https://img.shields.io/badge/AWS%20Redshift%20ML-SE%20(ML)%20Intern%20%7C%20Summer%202026-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=232F3E)](https://jayds22.github.io/Portfolio/post/chapter-11/)
-[![GSoC](https://img.shields.io/badge/Google%20Summer%20of%20Code%202026-Accord%20Project-34A853?style=for-the-badge&logo=google&logoColor=white&labelColor=4285F4)](https://summerofcode.withgoogle.com/programs/2026)
-[![Linux Foundation](https://img.shields.io/badge/The%20Linux%20Foundation-Accord%20Project-0094FF?style=for-the-badge&logo=linuxfoundation&logoColor=white&labelColor=003366)](https://www.linuxfoundation.org/)
-
-</div>
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-guwalani-66763b191/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white)](https://jayds22.github.io/Portfolio/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jguwalan@umd.edu)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@guwalanijj)
-
-</div>
+**Current:** Maintainer & Technical Steering Committee Member, Accord Project APAP (The Linux Foundation). SDE II @ AWS Redshift / Bedrock ML (returning Aug 2027).
+**Education:** M.S. Data Science, University of Maryland, College Park, May 2027.
+**Previously:** AWS SDE ML Intern (Redshift ML native vector search; AUTA AI Hackathon Winner, top of 800+ interns), Sr. AI/ML Engineer @ Cross Country Healthcare, Sr. Data Science Engineer @ Bridgestone (Azuga).
 
 ---
 
-### Currently
+### What I'm shipping
 
-**Graduate Research Assistant, University of Maryland** - Sep 2026-present
-HPC I/O research for [Open OnDemand](https://openondemand.org/) under **Dr. Alan Sussman**, in collaboration with the [Ohio Supercomputer Center](https://www.osc.edu/) and [Princeton Plasma Physics Lab (PPPL)](https://www.pppl.gov/).
+- **[rust-inference-router](https://github.com/JayDS22/rust-inference-router)**, Rust port of NVIDIA Dynamo's KV-cache-aware request router (~1.2K LOC, tokio + tonic + dashmap, radix tree + consistent-hash fallback).
+- **[HPC-llm-bench](https://github.com/JayDS22/HPC-llm-bench)**, FSDP fine-tuning of Qwen2.5-7B on 2-node 16x H200 Slurm cluster; vLLM inference benchmarking with 3.6x throughput headline.
+- **[PrismBench](https://github.com/JayDS22/PrismBench)**, Multi-agent LLM evaluation framework; 9 agents x 3 tasks + MCDM routing (WSM / TOPSIS / PROMETHEE-II); Claude Code 10x cost reduction vs raw API, Wilcoxon p_adj=0.0234.
+- **[enterprise-assistant-reference](https://github.com/JayDS22/enterprise-assistant-reference)**, Enterprise multi-agent AI reference: Next.js 15 + OpenAI Agents SDK + Postgres RLS + OpenTelemetry, seeded with 10K customers / 40K tickets.
+- **[hex-gtm-dashboard](https://github.com/JayDS22/hex-gtm-dashboard)** + **[gtm-semantic-layer](https://github.com/JayDS22/gtm-semantic-layer)**, GTM analytics stack: Hex command center on dbt + MetricFlow + DuckDB semantic layer.
+- **[claude-tool-use-eval](https://github.com/JayDS22/claude-tool-use-eval)**, Playwright + CDP + Claude Sonnet 4.6 tool-use browser agent with 6-axis evaluation harness.
 
-**Software Engineer (ML) Intern, AWS Redshift ML Team** - Summer 2026 (completed)
-Shipped a native vector search prototype into Redshift's query engine (500K-50M vectors, sub-100ms) and Bedrock ML integrations that cut LLM time-to-production from weeks to days. Won the org-wide **Amazon AUTA AI Hackathon** among 800+ Amazon interns for a multi-model cost-aware router (3.2x cheaper inference). [Case study →](https://jayds22.github.io/Portfolio/post/chapter-11/)
-
-**[GSoC 2026 Contributor](https://github.com/accordproject/apap)** - Hardened the [Accord Project Agreement Protocol](https://github.com/accordproject/apap) MCP server under [The Linux Foundation](https://www.linuxfoundation.org/). Shipped the typed service-layer port, MCP SDK 2.0 migration, PG18 + RLS smoke, paged MCP resource URIs, and the A2A wrapper design of record. Mentors: Niall Roche, Dan Selman. [Blog write-up →](https://accordproject.org/news/gsoc-2026-rewiring-apap-for-agents/)
-
----
-
-### Featured Projects
-
-| Domain | Project | Highlights |
-|--------|---------|------------|
-| AWS / Redshift ML | [AWS Redshift Vector Search + Bedrock ML](https://jayds22.github.io/Portfolio/post/chapter-11/) | Native semantic search in Redshift query engine (500K-50M vectors, sub-100ms); Bedrock ML integrations cut LLM time-to-production weeks→days. **Amazon AUTA Hackathon Winner** (org-wide, 800+ interns, 3.2x cost reduction). |
-| Open Source / GSoC '26 | [Accord Project APAP/MCP](https://github.com/accordproject/apap) | Hardened the MCP server: typed service layer, MCP SDK 2.0 migration, PG18 support, A2A wrapper design. [POC](https://github.com/JayDS22/apap-mcp-poc) · [Blog](https://accordproject.org/news/gsoc-2026-rewiring-apap-for-agents/) |
-| GenAI / LLM | [Production LLM Serving Framework](https://github.com/JayDS22/Production-LLM-Serving-Optimization-Framework) | vLLM continuous batching, **12.3K req/sec**, 42ms P50, INT4 quantization, 70% memory savings |
-| Multi-Agent AI | [ConstellationAI Multi-Agentic RAG](https://github.com/JayDS22/ConstellationAI-Multi-Agentic-RAG) | LangGraph orchestration, semantic caching, real-time token optimization, GPU monitoring |
-| Data Engineering | [Enterprise Data Warehouse](https://github.com/JayDS22/Enterprise-Data-Warehouse) | **24B records**, <60s latency, 100K records/sec, 32 fact tables, 128 dimensions |
-| Distributed Systems | [Big Data Query Platform on K8s](https://github.com/JayDS22/Distributed-Big-Data-Query-Platform-on-Kubernetes) | Distributed query engine on Kubernetes, horizontal scaling, fault-tolerant execution | 
-| Medical Imaging | [Real-Time Medical Image Enhancement](https://github.com/JayDS22/Real-Time-Medical-Image-Enhancement-System) | DDPM + 3D U-Net for CT/MRI, SSIM: 0.89, <2s on 512³ volumes, 92% radiologist approval |
-| Quantitative Finance | [Quant Trading Platform](https://github.com/JayDS22/Quantitative-Portfolio-Management-And-Trading-Platform) | LSTM/Transformer HFT, Sharpe: 2.1, 87.3% directional accuracy, 1M+ ticks/sec |
-| Computer Vision | [Industrial Quality Control CV](https://github.com/JayDS22/Industrial-Quality-Control-Computer-Vision-System-) | YOLOv8 + ResNet-50, 94.2% accuracy, 500+ images/min, <150ms, TensorRT |
-| Infrastructure | [Automated Infra Provisioning](https://github.com/JayDS22/Automated-Infrastructure-Provisioning-System) | Terraform, Ansible, Puppet, VMware vSphere/NSX-T, 85% faster deployments, 95% compliance |
-| Experimentation | [Real-Time Experimentation Platform](https://github.com/JayDS22/Real-Time-Experimentation-Platform) | Thompson sampling, CUPED, causal inference, Benjamini-Hochberg, 50+ experiments |
-
-> **[See all 70+ repositories →](https://github.com/JayDS22?tab=repositories)**
+Also maintaining: 28 merged upstream PRs on [accordproject/apap](https://github.com/accordproject/apap), Linux Foundation agreement protocol / MCP server reference.
 
 ---
 
-### What I Work With
+### Writing
 
-**Languages** · Python · Java · Scala · SQL · TypeScript · JavaScript · C++ · Go · R
-
-<details>
-<summary><strong>ML & AI</strong> - PyTorch · TensorFlow · Scikit-Learn · HuggingFace · LangChain · and more</summary>
-<br>
-
-PyTorch · TensorFlow · Scikit-Learn · XGBoost · LightGBM · HuggingFace Transformers · LangChain · LangGraph · OpenAI · Anthropic Claude · MLflow · Weights & Biases · Optuna · Ray Tune · ONNX · TensorRT · vLLM · NVIDIA NeMo · Stan · PyMC
-
-</details>
-
-<details>
-<summary><strong>Backend & APIs</strong> - FastAPI · Flask · Spring Boot · Node.js · and more</summary>
-<br>
-
-FastAPI · Flask · Django · Spring Boot · Node.js · Express · REST · gRPC · GraphQL · WebSockets · Celery · RabbitMQ · API Gateway
-
-</details>
-
-<details>
-<summary><strong>Data & Distributed Systems</strong> - Spark · Kafka · Airflow · Snowflake · and more</summary>
-<br>
-
-Apache Spark · Apache Kafka · Apache Airflow · Prefect · Apache Flink · Delta Lake · Apache Hudi · Databricks · Snowflake · dbt · Apache Hive · Presto/Trino
-
-</details>
-
-<details>
-<summary><strong>Databases & Storage</strong> - PostgreSQL · MongoDB · Redis · Neo4j · and more</summary>
-<br>
-
-PostgreSQL · MySQL · MongoDB · Redis · Elasticsearch · Apache Cassandra · Neo4j · ClickHouse · DynamoDB · Redshift · BigQuery · Pinecone · ChromaDB · S3 · HDFS
-
-</details>
-
-<details>
-<summary><strong>Cloud & Infrastructure</strong> - AWS · Azure · GCP · Kubernetes · Terraform · and more</summary>
-<br>
-
-**AWS**: SageMaker · Bedrock · Lambda · Step Functions · EKS · ECR · EventBridge · Glue · Kinesis · Redshift · S3 · CloudFormation · CDK
-**Azure**: Data Factory · Synapse · Purview · AKS · Azure ML
-**GCP**: Vertex AI · BigQuery · GKE · Dataflow · Pub/Sub
-**IaC & Containers**: Terraform · Ansible · Puppet · Docker · Kubernetes · Helm
-
-</details>
-
-<details>
-<summary><strong>DevOps & Monitoring</strong> - GitHub Actions · Jenkins · Prometheus · Grafana · and more</summary>
-<br>
-
-GitHub Actions · Jenkins · ArgoCD · GitOps · Prometheus · Grafana · ELK Stack · Datadog · CloudWatch · PagerDuty · SonarQube · Trivy · CI/CD pipeline design
-
-</details>
-
-<details>
-<summary><strong>Analytics & Visualization</strong> - Tableau · Power BI · Plotly · Streamlit · and more</summary>
-<br>
-
-Tableau · Power BI · Apache Superset · Looker · Plotly · Streamlit · Jupyter · Matplotlib · Seaborn · D3.js
-
-</details>
-
-<details>
-<summary><strong>Statistical Methods</strong> - Bayesian Inference · Causal Inference · Survival Analysis · and more</summary>
-<br>
-
-Bayesian Inference (Stan/PyMC) · MCMC · Hierarchical Models · Causal Inference · Propensity Score Matching · Difference-in-Differences · Instrumental Variables · Survival Analysis (Cox/Kaplan-Meier) · Time Series (ARIMA/GARCH/State-Space) · A/B Testing · Multi-Armed Bandits · Sequential Testing · Power Analysis
-
-</details>
+- Accord Project blog: ["GSoC 2026: Rewiring APAP for Agents: MCP, A2A, and a Shared Service Layer"](https://accordproject.org/news/gsoc-2026-rewiring-apap-for-agents/)
+- IEEE Access 2025: "Predictive Maintenance in Telematics using Machine Learning" (ISSN 2169-3536)
+- IJAET 2023: "Optimizing Analytics using Data Science and AI" (ISSN 2633-8289)
 
 ---
 
-### Impact
+### Reach
 
-<table>
-<tr>
-<td align="center"><strong>24B+</strong><br>records/day processed</td>
-<td align="center"><strong><200ms</strong><br>real-time inference</td>
-<td align="center"><strong>$122.9M+</strong><br>ML-driven savings</td>
-<td align="center"><strong>13.4K</strong><br>crashes prevented</td>
-</tr>
-<tr>
-<td align="center"><strong>99%+</strong><br>system uptime</td>
-<td align="center"><strong>74.4%</strong><br>infra cost reduction</td>
-<td align="center"><strong>2 IEEE + 1 IJAET</strong><br>peer-reviewed publications</td>
-<td align="center"><strong>130+</strong><br>professionals mentored</td>
-</tr>
-</table>
-
----
-
-### Recognition
-
-<div align="center">
-
-![AUTA Winner](https://img.shields.io/badge/AUTA%20AI%20Hackathon-Amazon%20Winner%20%7C%20Summer%202026-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-![GSoC 2026](https://img.shields.io/badge/GSoC%202026-Accord%20Project%20%2F%20Linux%20Foundation-orange?style=for-the-badge&logo=google&logoColor=white)
-![Best Performer](https://img.shields.io/badge/Best%20Performer%20FY%202023--24-Bridgestone%20Group-gold?style=for-the-badge)
-![Hackathon Judge](https://img.shields.io/badge/Hackathon%20Judge-HackMIT%20%7C%20UCLA%20LA%20Hacks-blue?style=for-the-badge)
-![Research](https://img.shields.io/badge/Publications-IEEE%20%7C%20IJAET-green?style=for-the-badge&logo=ieee&logoColor=white)
-
-</div>
-
-- **Amazon AUTA AI Hackathon Winner - Summer 2026** - org-wide top winner among 800+ Amazon interns for a multi-model cost-aware router (3.2x cost reduction on production inference)
-- **Google Summer of Code 2026** - Selected contributor for Accord Project (The Linux Foundation), Idea #4: Hardening the APAP / MCP Server
-- **Best Performer FY 2023-24** - Bridgestone Group, recognized for enterprise AI delivery
-- **Hackathon Judge & Mentor** - HackMIT, UCLA LA Hacks
-- **Peer-Reviewed Publications** - 2 IEEE papers and 1 IJAET journal on ML for predictive maintenance and supply chain optimization; viXra preprint on automotive telematics
-
-### Publications
-
-- **Predictive Maintenance in Automotive using Machine Learning** - IEEE Digital Xplore Library (Accepted, September 2024; ISSN 2169-3536; Manuscript Access-2024-36520). LSTM + SHAP interpretability on high-frequency CAN bus telematics; distributed training on Apache Spark, deployed on AWS Lambda for real-time failure prediction.
-- **Optimizing Supply Chain Management Through Data Science and AI: A Data-Driven Approach** - IJAET, Vol. 5 No. 4 (December 2023; ISSN 2633-4828). Hybrid descriptive + prescriptive analytics framework for supply chain optimization; predictive lead time, inventory turnover, and demand variability forecasting.
-- **Predictive Maintenance in Automotive Telematics using Machine Learning** - [viXra:2511.0028](https://vixra.org/pdf/2511.0028v1.pdf) (preprint). K-NN, Random Forest, SVM for truck load classification via CAN bus telematics; 95.97% accuracy.
-
----
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=jayds22&theme=tokyonight" alt="GitHub Streak" />
-</p>
+- Email: guwalanijj@gmail.com
+- Portfolio: [jayds22.github.io](https://jayds22.github.io)
